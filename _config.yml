@@ -170,6 +170,8 @@ exclude:
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
+  - .codex
+  - .devcontainer
   - .github
   - .jekyll-assets-cache
   - .sass-cache
@@ -183,13 +185,28 @@ exclude:
   - Gemfile
   - Gruntfile.js
   - gulpfile.js
+  - images/500x300.png
+  - images/bio-photo-2.jpg
+  - images/bio-photo.jpg
+  - images/editing-talk.png
+  - images/themes
   - LICENSE
+  - AGENTS.md
+  - README.md
+  - docs
+  - docker-compose.yaml
   - local
   - log
+  - markdown_generator
   - node_modules
   - package.json*
   - Rakefile
   - README
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - tmp
   - vendor
 keep_files:

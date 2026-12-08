@@ -36,7 +36,7 @@ Template examples and placeholders must always be distinguished from verified pe
 
 ## Normal update workflow
 
-`User/Codex request -> inspect current source and repository -> edit only the relevant content -> validate -> commit -> push to origin/master -> GitHub Pages deployment -> live-site verification`
+`User/agent request -> inspect current source and repository -> edit only the relevant content -> validate -> commit -> push to origin/master -> GitHub Pages deployment -> live-site verification`
 
 Validation should include focused status and diff review, `git diff --check`, an available local build, checks for unrelated changes, and verification of the affected live page.
 

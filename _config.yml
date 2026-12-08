@@ -170,6 +170,7 @@ exclude:
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
+  - .claude
   - .codex
   - .devcontainer
   - .github
@@ -192,6 +193,7 @@ exclude:
   - images/themes
   - LICENSE
   - AGENTS.md
+  - CLAUDE.md
   - README.md
   - docs
   - docker-compose.yaml

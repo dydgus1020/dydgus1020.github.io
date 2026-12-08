@@ -75,6 +75,12 @@ Teaching
 {% endfor %}
 </ul>
 
+Advisory Activities
+======
+
+- **November 2026:** External Expert, Expert Advisory Meeting on the Project for Advancing AI-based Drainage Pump Station Operation, Korea Rural Community Corporation (KRC)
+  - Advised on AI-based time-series prediction of internal water levels at drainage pump stations
+
 Grant, Scholarship and Award
 ======
 

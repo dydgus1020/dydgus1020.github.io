@@ -84,12 +84,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  submitted:
+    title: 'Submitted / Under Review'
   books:
     title: 'Books'
   manuscripts:
     title: 'Published'
-  submitted:
-    title: 'Submitted / Under Review'
   conferences:
     title: 'Conference Papers'
 

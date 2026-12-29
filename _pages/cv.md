@@ -45,11 +45,23 @@ Education
 Publications
 ======
 
+{% assign submitted_pubs = site.publications | where: "category", "submitted" %}
+{% if submitted_pubs.size > 0 %}<h3>Published</h3>{% endif %}
 <ul>
 {% for post in site.publications reversed %}
+  {% if post.category == "submitted" %}{% continue %}{% endif %}
   {% include archive-single-cv.html %}
 {% endfor %}
 </ul>
+
+{% if submitted_pubs.size > 0 %}
+<h3>Submitted / Under Review</h3>
+<ul>
+{% for post in submitted_pubs reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}
+</ul>
+{% endif %}
 
 Talks
 ======

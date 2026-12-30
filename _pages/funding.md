@@ -5,22 +5,22 @@ permalink: /funding/
 author_profile: true
 ---
 
-## Ongoing
+{% comment %}Funding records live in _data/cv.yml and are shared with the CV page and the PDF CV.{% endcomment %}
+{% assign groups = "ongoing:Ongoing,completed:Completed" | split: "," %}
+{% for g in groups %}
+{% assign key = g | split: ":" | first %}
+{% assign items = site.data.cv.funding | where: "status", key %}
+{% if items.size > 0 %}
+## {{ g | split: ":" | last }}
 
-### Deep Learning for high-performance solution of Nonlinear fractional-order systems: overcoming theoretical numerical implementation challenges
+{% for f in items %}
+### {{ f.title }}
 
-- **Role:** Principal Investigator
-- **Funding program:** Sejong Science Fellowship (Domestic Track)
-- **Funding agency:** National Research Foundation of Korea (NRF)
-- **Project period:** March 2026 – February 2031
-- **Grant No.:** RS-2026-25479175
-
-## Completed
-
-### Neural network architecture based on numerical analysis R&D for solving time-fractional PDEs.
-
-- **Role:** Principal Investigator
-- **Funding program:** Creative Challenge Research Program
-- **Funding agency:** National Research Foundation of Korea (NRF)
-- **Project period:** June 2023 – May 2026
-- **Grant No.:** RS-2023-00237912
+- **Role:** {{ f.role }}
+- **Funding program:** {{ f.program }}
+- **Funding agency:** {{ f.agency }}
+- **Project period:** {{ f.period }}
+- **Grant No.:** {{ f.grant_no }}
+{% endfor %}
+{% endif %}
+{% endfor %}

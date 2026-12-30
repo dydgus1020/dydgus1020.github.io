@@ -59,9 +59,11 @@ Use focused commits. Do not force-push or rewrite Git history.
 
 ### CV
 
-- Synchronize website CV content from the user's authoritative private CV.
+- The homepage is the authoritative CV source. Education, positions, research interests, funding, advisory activities and skills live in `_data/cv.yml`; publications, talks and teaching come from their collections. `_pages/cv.md`, `_pages/funding.md` and the PDF CV all read these sources.
+- The public PDF CV at `files/Yonghyeon_Jeon_CV.pdf` is generated, not hand-edited: run `python scripts/cv/build_cv.py` (needs Typst on PATH; template `scripts/cv/cv.typ`).
+- After any change to `_data/cv.yml`, `_publications/`, `_talks/` or `_teaching/`, regenerate the PDF and commit it in the same commit, then check the downloaded PDF on the live site.
+- The PDF with private fields (phone number) is built outside this repository from the private folder; never commit private fields or that PDF.
 - Never copy or commit the private TeX source to this public repository.
-- Keep the public downloadable CV at `files/Yonghyeon_Jeon_CV.pdf`.
 - Do not publish the user's phone number in HTML unless explicitly requested.
 
 ### About and sidebar
@@ -89,8 +91,10 @@ Do not restore template-only entries such as Portfolio, Blog Posts, or Guide unl
 - `_data/navigation.yml`: main navigation
 - `_pages/about.md`: homepage and About Me
 - `_pages/research.md`: editorial Research page
-- `_pages/funding.md`: verified funding records
+- `_data/cv.yml`: CV records shared by the CV page, the Funding page and the PDF CV
+- `_pages/funding.md`: Funding page (reads `_data/cv.yml`)
 - `_pages/cv.md`: web CV
+- `scripts/cv/`: PDF CV generator (`build_cv.py`) and Typst template (`cv.typ`)
 - `_publications/`: publication collection
 - `_talks/`: talk collection
 - `_teaching/`: teaching collection

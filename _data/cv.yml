@@ -1,0 +1,77 @@
+# Structured CV data shared by the web CV and the generated PDF CV.
+# Publications, talks and teaching come from their collections; edit those instead.
+
+position: "Postdoctoral Research Associate"
+affiliation: "Department of Mathematical Sciences, UNIST"
+location: "Ulsan, South Korea"
+website: "https://dydgus1020.github.io"
+
+research_interests:
+  - area: "Numerical Analysis"
+    topics: "Fractional differential equations; Partial differential equations"
+  - area: "Machine Learning"
+    topics: "Time Series; Machine Learning; Physical-informed Neural Network; Neural Network Architecture"
+  - area: "Fractional Calculus"
+    topics: "Time Series; Caputo; Fractional differential equation"
+
+career:
+  - period: "September 2024 – Present"
+    title: "Postdoctoral Research Associate"
+    organization: "Department of Mathematical Sciences, UNIST"
+    location: "Ulsan, South Korea"
+  - period: "September 2022 – August 2024"
+    title: "Postdoctoral Research Associate"
+    organization: "Mechatronics Research Center, Hongik University"
+    location: "Sejong, South Korea"
+
+education:
+  - period: "March 2016 – August 2022"
+    degree: "Ph.D. in Mathematics"
+    department: "Department of Mathematics"
+    institution: "Kyungpook National University"
+    location: "Daegu, South Korea"
+    gpa: "3.84/4.0"
+    thesis: "Two Approaches of semi-Lagrangian Scheme for Solving Unsteady Coupled Burgers' Equations"
+    thesis_url: "https://dcollection.knu.ac.kr/public_resource/pdf/000000102153_20220822214901.pdf"
+    advisers: "Prof. Philsu Kim"
+  - period: "March 2014 – February 2016"
+    degree: "Master of Science"
+    department: "Department of Mathematics"
+    institution: "Kyungpook National University"
+    location: "Daegu, South Korea"
+    gpa: "3.74/4.0"
+    thesis: "A Variable Order Method for Solving Stiff Initial Value Problems"
+    thesis_url: "https://dcollection.knu.ac.kr/public_resource/pdf/000000067259_20220622162527.pdf"
+    advisers: "Prof. Philsu Kim and Prof. Sang Dong Kim"
+  - period: "March 2008 – February 2014"
+    degree: "Bachelor of Science"
+    department: "Department of Mathematics"
+    institution: "Kyungpook National University"
+    location: "Daegu, South Korea"
+    gpa: "3.44/4.0"
+    advisers: "Prof. Eun Sup Kim"
+
+funding:
+  - title: "Deep Learning for high-performance solution of Nonlinear fractional-order systems: overcoming theoretical numerical implementation challenges"
+    role: "Principal Investigator"
+    program: "Sejong Science Fellowship (Domestic Track)"
+    agency: "National Research Foundation of Korea (NRF)"
+    period: "March 2026 – February 2031"
+    grant_no: "RS-2026-25479175"
+    status: "ongoing"
+  - title: "Neural network architecture based on numerical analysis R&D for solving time-fractional PDEs."
+    role: "Principal Investigator"
+    program: "Creative Challenge Research Program"
+    agency: "National Research Foundation of Korea (NRF)"
+    period: "June 2023 – May 2026"
+    grant_no: "RS-2023-00237912"
+    status: "completed"
+
+advisory:
+  - period: "November 2026"
+    role: "External Expert"
+    activity: "Expert Advisory Meeting on the Project for Advancing AI-based Drainage Pump Station Operation"
+    organization: "Korea Rural Community Corporation (KRC)"
+    detail: "Advised on AI-based time-series prediction of internal water levels at drainage pump stations"
+
+computer_skills: "MATLAB, MATHEMATICA, C/C++, Python, LaTeX"
